@@ -1,0 +1,7 @@
+{
+  "name": "Gifté X",
+  "description": "The ultimate AI-powered image editor. Transform your photos with text prompts or generate stunning, realistic AI portraits in the Photo Booth. Supports file uploads, URL pasting, and live camera capture.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
